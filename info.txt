@@ -1,0 +1,45 @@
+MENU - RED (Hover)
+TITLES - RED
+ICONS - RED
+BUTTONS - GREEN
+
+Logo et images en format .webp
+Bouton WhatsApp sur la page d'accueil
+
+MENU:
+HOME
+ABOUT US
+APPOINTEMENT
+SERVICES
+BLOG
+CONTACT US
+
+
+OUR SERVICES
+COCKROACH CONTROL
+Cockroaches are the most dominated among all household pests found all over the world. Personal efforts at eliminating these pests are ineffective and time consuming.
+
+BIRD CONTROL
+Birds are a source of variety of problems in industry. They are a constant irritant due to their dropping, feathers, twig, etc.
+
+DISINFECTION
+The whole world is fighting against deadly Coronavirus Pandemic and it’s severely impacting everyone from our families to our businesses to our Country.
+
+GENERAL PEST CONTROL
+Spiders, Lizards, Silver Fish etc. are pests that thrive around human dwellings. Unclean conditions increase their numbers.
+
+RODENT CONTROL
+Rats and mice are among the most widespread and cunning of the animals that live on man for their food and shelter.
+
+TERMITE CONTROL
+Termites cause Crores of Rupees in damage each year. They primarily feed on wood, but also damage paper, books, insulation, and even swimming pool liners and filtration systems.
+
+VECTOR CONTROL
+Mosquitoes cause irritation to humans and livestock and promote the spread of diseases. Their biting (piercing and sucking feeding action of the female) is an ever annoyance to humans.
+
+
+HAPPY CUSTOMERS
+YEARS OF EXPERIENCE
+AWARD WINNING
+
+When we finish to scroll hero section, display a fixed contact button
